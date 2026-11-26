@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">NovelOS</string>
+    <string name="creator_attribution">Rivalism Production Console</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_bible">Cast Bible</string>
+    <string name="nav_settings">Settings</string>
+    <string name="honest_limits_title">Honest System Limits</string>
+    <string name="honest_limits_subtitle">Disciplined foundation — not production-ready</string>
+    <string name="warning_consistency_unproven">Consistency: UNPROVEN (reference placeholders only)</string>
+    <string name="warning_ai_video_fallback">AI video not implemented yet — falling back to zoom_in</string>
+    <string name="warning_mock_output">MOCK OUTPUT — Procedural placeholder, not live-generated</string>
+    <string name="warning_not_live_verified">Not live-verified in production</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "NovelOS",
+  "description": "Story-to-manhwa and narrated video production studio by Rivalism with sequential pipeline gates, BudgetGuard, and mock-first honesty.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
